@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Large model files (too big for GitHub, use HuggingFace Hub or Git LFS instead)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.ggml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Outputs - exclude large binary model weights but keep structure files
+outputs/merged-model/*.safetensors
+outputs/merged-model/*.bin
+outputs/checkpoint-*/pytorch_model*.bin
+outputs/checkpoint-*/model.safetensors
+
+# Training logs (optional, uncomment if you don't want them)
+# outputs/logs/

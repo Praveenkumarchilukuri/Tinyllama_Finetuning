@@ -1,0 +1,13 @@
+# ─── API Deployment Dependencies ────────────────────────────────────────────
+# These are lightweight dependencies for running the inference API only.
+# You do NOT need the full training stack to run the API server.
+
+# Web framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.25.0
+
+# LLM inference engine (loads GGUF models)
+llama-cpp-python>=0.2.0
+
+# Data validation
+pydantic>=2.0.0

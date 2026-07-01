@@ -1,0 +1,11 @@
+{
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "epochs": 3,
+  "learning_rate": 0.0002,
+  "final_train_loss": 1.572662353515625,
+  "final_eval_loss": 1.4884033203125,
+  "training_runtime_seconds": 37.4402,
+  "adapter_path": "D:\\Projects\\Tinyllama Finetuning\\outputs\\lora-adapter"
+}
